@@ -1,0 +1,14 @@
+# Server
+HOST=0.0.0.0
+PORT=1337
+
+
+# Database
+DATABASE_CLIENT=postgres # Never changes
+DATABASE_HOST=postgres17 # Docker Production: namesapp-postgres-umz8gy; Docker: postgres17; #Outside Docker: localhost|127.0.0.1
+DATABASE_PORT=5432 # Never changes
+DATABASE_NAME=news_database # Name by project
+DATABASE_USERNAME=postgres
+DATABASE_PASSWORD=MyPass123 # Main access 
+DATABASE_SSL=false
+DATABASE_FILENAME=''
